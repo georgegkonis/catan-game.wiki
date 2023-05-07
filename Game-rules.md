@@ -1,5 +1,3 @@
-Sure! Here are the rules of the game "Settlers of Catan" in Markdown format:
-
 # Settlers of Catan
 
 ## Object of the Game
